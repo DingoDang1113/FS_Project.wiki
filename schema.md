@@ -19,6 +19,7 @@
 | position_id | bignit | not null, foreign_key |
 
 + jobs_table 
+
 | Fields | Type | Details |
 |---|---|---|
 | id | bignit | not null, primary key, unique |
