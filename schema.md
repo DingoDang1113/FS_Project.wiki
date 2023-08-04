@@ -32,6 +32,7 @@
 
 
 + level_table
+
 |Fields |Type |Details |
 |---|---|---|
 | id | bignit | not null, primary key, unique |
