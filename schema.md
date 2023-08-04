@@ -20,7 +20,7 @@
 
 + jobs_table 
 
-| Fields | Type | Details |
+|Fields |Type |Details |
 |---|---|---|
 | id | bignit | not null, primary key, unique |
 | job_code | string | not null, unique |
@@ -29,3 +29,12 @@
 | job_family_description | string | not null |
 | job_function_code | string | not null |
 | job_function_code_description | string | not null |
+
+
++ level_table
+|Fields |Type |Details |
+|---|---|---|
+| id | bignit | not null, primary key, unique |
+| level_code | string | not null, unique |
+| level_description | string | not null |
+| title | string | optional |
