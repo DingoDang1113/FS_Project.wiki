@@ -39,3 +39,22 @@
 | level_code | string | not null, unique |
 | level_description | string | not null |
 | title | string | optional |
+
+
++ Organization_hierachy_table 
+
+| Fields | Type | Description |
+|---|---|---|
+| id | bignit | not null, primary, unique |
+| position_code | string | not null, unique |
+| position_description | string | not null |
+| mgr_position_code | string | not null |
+| matrix_mgr_position_code | string | optional |
+| department_code | string | not null |
+| department_description | string | not null |
+| org_level_one_id | string | not null |
+| org_level_one_name | string | not null |
+| org_level_two_id | string | not null |
+| org_level-two_name | string | not null |
+| org_level_three_id | string | not null |
+| org_level_three_name | string | not null |
