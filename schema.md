@@ -1,19 +1,30 @@
 ## The website is operating with following data tables
-+ users 
++ users table
 
-| Fields | Type | Details |  |  |
-|---|---|---|---|---|
-| id | bignit | not null, primary key, unique |  |  |
-| first_name | string | not null |  |  |
-| last_name | string | not null |  |  |
-| gender | string | not null |  |  |
-| birth_date | date | not null |  |  |
-| ethnicity | string | not null |  |  |
-| jobcode_id | bignit | not null, foreign_key |  |  |
-| level_id | bignit | not null, foreign_key |  |  |
-| office_id | bignit | not null, foreign_key |  |  |
-| Mgr_id | bignit | not null, foreign_key |  |  |
-| start-date | date | not null, foreign_key |  |  |
-| salary | integer | not null, foreign_key |  |  |
+|Fields |Type |Details |
+|---|---|---|
+| id | bignit | not null, primary key, unique |
+| first_name | string | not null |
+| last_name | string | not null |
+| gender | string | not null |
+| birth_date | date | not null |
+| ethnicity | string | not null |
+| jobcode_id | bignit | not null, foreign_key |
+| level_id | bignit | not null, foreign_key |
+| office_id | bignit | not null, foreign_key |
+| Mgr_id | bignit | not null, foreign_key |
+| start-date | date | not null, foreign_key |
+| salary | integer | not null |
+| dept_id | bignit | not null, foreign_key |
+| position_id | bignit | not null, foreign_key |
 
-+ 
++ jobs_table 
+| Fields | Type | Details |
+|---|---|---|
+| id | bignit | not null, primary key, unique |
+| job_code | string | not null, unique |
+| job_code_description | string | not null |
+| job_family_code | string | not null |
+| job_family_description | string | not null |
+| job_function_code | string | not null |
+| job_function_code_description | string | not null |
