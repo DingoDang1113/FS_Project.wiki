@@ -118,4 +118,37 @@ Hierarchy Sample
   }
 ]
 ```
+HR Case Sample 
 
+``` js
+[
+  {
+    "id": 901,
+    "request_title": "Leave Request",
+    "request_category": "HR Services",
+    "requester_id": 101,
+    "request": "I would like to request a leave of absence for personal reasons, starting next week.",
+    "request_date": "2023-08-05",
+    "receiver_Lv1_id": 1111,
+    "receiver_Lv1_comments": "Leave request accepted. Coordinate with your manager for coverage.",
+    "receiver_Lvl1_comment_date": "2023-08-05",
+    "receiver_Lv2_id": 2222,
+    "receiver_Lv2_comments": "Acknowledged. Make sure to update your calendar.",
+    "receiver_Lvl2_comment_date": "2023-08-06"
+  },
+  {
+    "id": 902,
+    "request_title": "Salary Query",
+    "request_category": "HR Services",
+    "requester_id": 102,
+    "request": "I have a question about my recent salary slip, there's an unclear deduction.",
+    "request_date": "2023-08-05",
+    "receiver_Lv1_id": 1112,
+    "receiver_Lv1_comments": "Query acknowledged. Passing on to payroll department for clarification.",
+    "receiver_Lvl1_comment_date": "2023-08-05",
+    "receiver_Lv2_id": 2223,
+    "receiver_Lv2_comments": "The deduction was for your health insurance premium. Let us know if you need more details.",
+    "receiver_Lvl2_comment_date": "2023-08-06"
+  }
+]
+```
