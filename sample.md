@@ -125,7 +125,7 @@ HR Case Sample
   {
     "id": 901,
     "request_title": "Leave Request",
-    "request_category": "HR Services",
+    "request_category": "Benefits",
     "requester_id": 101,
     "request": "I would like to request a leave of absence for personal reasons, starting next week.",
     "request_date": "2023-08-05",
@@ -139,7 +139,7 @@ HR Case Sample
   {
     "id": 902,
     "request_title": "Salary Query",
-    "request_category": "HR Services",
+    "request_category": "Payroll",
     "requester_id": 102,
     "request": "I have a question about my recent salary slip, there's an unclear deduction.",
     "request_date": "2023-08-05",
