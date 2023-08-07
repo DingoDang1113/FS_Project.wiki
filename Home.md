@@ -6,4 +6,4 @@
 
 +[Schema](schema)
 
-+[Sample State](sample state)
++[Sample](sample)
