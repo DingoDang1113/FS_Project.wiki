@@ -1,7 +1,4 @@
 1. **Hosting (08/07/2023)**
-   - Selection of hosting provider and platform
-   - Configuration of server settings
-   - Implementation of security measures and backups
 
 2. **Sign Up/Log In, demo users login (08/08/2023 - 08/10/2023)**
    - Creation of user
