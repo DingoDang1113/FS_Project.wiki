@@ -26,12 +26,14 @@
 
 7. **Production Readme (08/24/2023)**
 
-Bonus. **Org Chart (08/19/2023 - 08/22/2023)**
+ **_____________________________Bonus Features______________________________________________**
+
+1. **Org Chart (08/19/2023 - 08/22/2023)**
    - Visualization of organizational structure
    - Integration with existing employee data
    - Options for customization and scalability
 
-Bonus. **Workforce/Finance Dashboard (08/22/2023 - 08/24/2023)**
+2. **Workforce/Finance Dashboard (08/22/2023 - 08/24/2023)**
    - Aggregation of key workforce and financial metrics
      - E.g. Headcounts
    - Implementation of real-time data visualization
