@@ -13,7 +13,7 @@
 4. **Search (08/14/2023 - 08/16/2023)**
    - Look up employee(s) by employee ID, name, and job attributes
    - Return employee(s) and link to show page
-   - Update/reading specific employee based on their show page
+   - Update/Read specific employee based on their show page
 
 5. **HR Answer (08/17/2023 - 08/19/2023)**
    - Case management system to diverge employee request to different HR functions
