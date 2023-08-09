@@ -12,6 +12,6 @@
 
 +[Sample](sample)
 
-+[Frontend Routes and Components]
++[Frontend Routes and Components](front)
 
-+[Backend Routes]
++[Backend Routes](backend)
