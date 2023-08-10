@@ -14,7 +14,7 @@
 | level_id | bignit | not null, foreign_key |
 | office_id | bignit | not null, foreign_key |
 | Mgr_id | bignit | not null, foreign_key |
-| start_date | date | not null, foreign_key |
+| start_date | date | not null |
 | salary | integer | not null |
 | dept_id | bignit | not null, foreign_key |
 | position_id | bignit | not null, foreign_key |
