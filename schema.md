@@ -6,13 +6,13 @@
 | id | bignit | not null, primary key, unique |
 | first_name | string | not null |
 | last_name | string | not null |
-| candidate_id | bignit | not null, foreign_key |
-| jobcode_id | bignit | not null, foreign_key |
-| level_id | bignit | not null, foreign_key |
-| office_id | bignit | not null, foreign_key |
-| Mgr_id | bignit | not null, foreign_key |
+| candidate_id | bignit | not null, foreign_key, recruiting system |
+| jobcode_id | bignit | not null, foreign_key, jobs_table|
+| level_id | bignit | not null, foreign_key, levels_table|
+| Mgr_id | bignit | not null, foreign_key, users_table |
 | start_date | date | not null |
-| position_id | bignit | not null, foreign_key |
+| termination_date | date | not null |
+| position_id | bignit | not null, foreign_key, org_table |
 
 + jobs_table 
 
