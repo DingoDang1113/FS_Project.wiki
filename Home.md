@@ -1,7 +1,7 @@
 
 # HCM-WorkWeek 
 
-## Welcome to **HCM-WorkWeek** Wiki
+## Welcome to **HCM-WeekDay** Wiki
 
 [LiveDemo](www.google.com)
 
