@@ -10,9 +10,10 @@
    - Implement procedures for smooth onboarding
    - Design protocols for offboarding, including data retention and access management
 
-4. **Function Dashboard (08/13/2023 - 08/16/2023)**
+4. **Function Dashboard & Org Chart (08/13/2023 - 08/16/2023)**
    - Index page to list all the functions
    - Implementation of user-friendly design
+   - Org Chart - Integration with existing employee data
    - Inclusion of filtering and sorting functionalities
 
 5. **Search (08/17/2023 - 08/20/2023)**
@@ -28,12 +29,7 @@
 
  **_____________________________Bonus Features______________________________________________**
 
-1. **Org Chart**
-   - Visualization of organizational structure
-   - Integration with existing employee data
-   - Options for customization and scalability
-
-2. **Workforce/Finance Dashboard**
+1. **Workforce/Finance Dashboard**
    - Aggregation of key workforce and financial metrics
      - E.g. Headcounts
    - Implementation of real-time data visualization
