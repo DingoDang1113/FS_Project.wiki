@@ -10,16 +10,11 @@ sample data
         "first_name": "John",
         "last_name": "Doe",
         "candidate_id": 10001,
-        "gender": "M",
-        "birth_date": "1992-02-10",
-        "ethnicity": "Hispanic",
         "jobcode_id": 201,
         "level_id": 301,
         "office_id": 401,
         "Mgr_id": 501,
         "start_date": "2020-01-01",
-        "salary": 60000,
-        "dept_id": 601,
         "position_id": 701
       },
       "102": {
