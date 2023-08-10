@@ -1,5 +1,5 @@
 
-# HCM-WorkWeek 
+# HCM-WeekDay 
 
 ## Welcome to **HCM-WeekDay** Wiki
 
