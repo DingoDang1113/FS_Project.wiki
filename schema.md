@@ -13,7 +13,8 @@
 | start_date | date | not null |
 | termination_date | date | not null |
 | position_id | bignit | not null, foreign_key, org_table |
-company_id/foreign_key
+| company_id | bignit | not null, foreign_key, company_table |
+
 
 + jobs_table 
 
@@ -50,7 +51,7 @@ company_id/foreign_key
 | org_level_three_id | string | not null |
 | org_level_three_name | string | not null |
 
-+ case_table 
++ case_request_table 
 
 | Fields | Type | Description |
 |---|---|---|
@@ -59,7 +60,13 @@ company_id/foreign_key
 | request_category | string | not null, drop-down selection |
 | requester_id | bignit | not null, unique |
 | request | text | not null, maximum 800 |
-| requeste_date | date | not null |
+| request_date | date | not null |
+
++ case_comments_table 
+
+| Fields | Type | Description |
+| id | bignit | not null, primary, unique |
+| case_id | bignit | not null, foreign_key, case_request_table|
 | receiver_1_id | bignit | not null, unique |
 | receiver_1_comments | string | not null |
 | receiver_1_comment_date | date | not null |
@@ -67,8 +74,9 @@ company_id/foreign_key
 | receiver_2_comments | string | not null |
 | receiver_2_comment_date | date | not null |
 
++ company_table 
 
-add comments table for HR case 
-
-add company table 
-company_name/add 
+| Fields | Type | Description |
+| id | bignit | not null, primary, unique |
+| comapany_id | bignit | not null, indexed, unique |
+| comapany_name | text| not null |
