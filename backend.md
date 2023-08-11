@@ -3,7 +3,7 @@
 
 
 # API Endpoints 
-## Employees
+## Employees - filter by employees 
 * Get all employees: GET /api/employees
 * Get a specific employee: GET /api/employees/:id
 * Add a new employee: POST /api/employees
@@ -16,7 +16,7 @@
 * Logout: DELETE/api/session
 
 ## HR Cases 
-* Get all HR cases: GET /api/hr-cases
+* Get all HR cases: GET /api/hr-cases/:receiver-id 
 * Get a specific HR case: GET /api/hr-cases/:id
 * Add a new HR case: POST /api/hr-cases
 * Update an existing HR case: PUT /api/hr-cases/:id
