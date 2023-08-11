@@ -1,6 +1,7 @@
 Employees:
 * Employee individual page: /employees/:id
 * Edit employee own info: /employees/:id/edit
+* Employee sign up: /employees/signup
 
 HR-Admin 
 
