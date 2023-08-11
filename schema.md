@@ -13,6 +13,7 @@
 | start_date | date | not null |
 | termination_date | date | not null |
 | position_id | bignit | not null, foreign_key, org_table |
+company_id/foreign_key
 
 + jobs_table 
 
@@ -65,3 +66,9 @@
 | receiver_2_id | bignit | not null |
 | receiver_2_comments | string | not null |
 | receiver_2_comment_date | date | not null |
+
+
+add comments table for HR case 
+
+add company table 
+company_name/add 
