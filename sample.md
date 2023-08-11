@@ -64,7 +64,6 @@
       },
       "902": {}
     }
-    // Add other tables as needed
   },
   "session": {
     "currentUser": {
