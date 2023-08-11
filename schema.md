@@ -5,6 +5,7 @@
 | id              | bigint  | not null, primary key, unique                    |
 | first_name      | string  | not null                                         |
 | last_name       | string  | not null                                         |
+| status          | string  | not null                                         |
 | candidate_id    | bigint  | not null, recruiting system                      |
 | jobcode_id      | bigint  | not null, foreign key (jobs_table)               |
 | level_id        | bigint  | not null, foreign key (levels_table)             |
@@ -72,7 +73,7 @@
 | request_category| string  | not null, drop-down selection         |
 | requester_id    | bigint  | not null, unique                      |
 | request         | text    | not null, maximum 800 characters      |
-| request_status         | boolean    | not null      |
+| request_status  | boolean | not null                              |
 | request_date    | date    | not null                              |
 
 ### case_comments_table 
