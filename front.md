@@ -9,8 +9,8 @@ HR-Admin
 
 * List all employees for the specific company: /employees
 * View a specific employee: /employees/:id
- - Manage employee case 
- - HR admin would also access to HR admin functions
+  - Manage employee case 
+  - HR admin would also access to HR admin functions
 * Add a new employee: /employees/new
 * Edit an existing employee: /employees/:id/edit
 * Delete a case: /employees/:id/edit
