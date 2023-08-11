@@ -72,6 +72,7 @@
 | request_category| string  | not null, drop-down selection         |
 | requester_id    | bigint  | not null, unique                      |
 | request         | text    | not null, maximum 800 characters      |
+| request_status         | boolean    | not null      |
 | request_date    | date    | not null                              |
 
 ### case_comments_table 
@@ -80,12 +81,10 @@
 |------------------------|---------|-----------------------------------------------|
 | id                     | bigint  | not null, primary, unique                     |
 | case_id                | bigint  | not null, foreign key (case_request_table)    |
-| receiver_1_id          | bigint  | not null, unique                              |
-| receiver_1_comments    | string  | not null                                      |
-| receiver_1_comment_date| date    | not null                                      |
-| receiver_2_id          | bigint  | not null                                      |
-| receiver_2_comments    | string  | not null                                      |
-| receiver_2_comment_date| date    | not null                                      |
+| receiver_id          | bigint  | not null, unique                              |
+| receiver_comments    | string  | not null                                      |
+| receiver_comment_date| date    | not null                                      |
+
 
 ### company_table 
 
