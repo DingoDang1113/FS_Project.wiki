@@ -82,9 +82,10 @@
 |------------------------|---------|-----------------------------------------------|
 | id                     | bigint  | not null, primary, unique                     |
 | case_id                | bigint  | not null, foreign key (case_request_table)    |
-| receiver_id          | bigint  | not null, unique                              |
-| receiver_comments    | string  | not null                                      |
-| receiver_comment_date| date    | not null                                      |
+| parent_comment_id      | bigint  | not null, foreign key (case_comments_table)   |
+| receiver_id            | bigint  | not null, foreign key (users_table)           |
+| receiver_comments      | string  | not null                                      |
+| receiver_comment_date  | date    | not null                                      |
 
 
 ### company_table 
